@@ -28,10 +28,6 @@ local plugins = {
   -- LSP
   {
     "neovim/nvim-lspconfig",
-    dependencies = {
-      "williamboman/mason.nvim",           -- LSP Server
-      "williamboman/mason-lspconfig.nvim", -- Nvim lsp
-    },
   },
 
   -- Autocomplete
