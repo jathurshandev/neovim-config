@@ -10,5 +10,7 @@ vim.lsp.enable({
   "docker_language_server",
   "jsonls",
   "yamlls",
-  "nixd"
+  "nixd",
+  "clangd",
+  "glsl_analyser"
 })
