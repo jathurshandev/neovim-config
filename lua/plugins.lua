@@ -107,6 +107,11 @@ local plugins = {
   {
     "lukas-reineke/indent-blankline.nvim"
   },
+
+  -- Debugger interface
+  {
+    "puremourning/vimspector"
+  },
 }
 
 -- Install lazy.nvim if not present
